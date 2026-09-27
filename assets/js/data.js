@@ -15,10 +15,10 @@ const DATA = {
     location:   "Bengaluru, Karnataka",
     phone:      "+91-8762431756",
     email:      "prashanthktgowda123@gmail.com",
-    linkedin:   "www.linkedin.com/in/prashanth-k-t-4b596b249",   // ← update with real URL
-    github:     "https://github.com/prashanthkt",               // ← update with real URL
+    linkedin:   "www.linkedin.com/in/prashanth-k-t-4b596b249",
+    github:     "https://github.com/prashanthkt",
     bio:        "Software Development Engineer with hands-on experience building scalable backend systems and applied AI solutions. Strong foundation in data structures, algorithms, object-oriented design, and system development. Passionate about solving real-world problems through clean architecture, efficient code, and production-ready machine learning applications.",
-    available:  true,   // shows "Available for opportunities" badge
+    available:  true,
   },
 
   /* ── Stats (hero counter row) ─────────────────────── */
@@ -85,18 +85,6 @@ const DATA = {
       period:       "2021 – 2025",
       score:        "CGPA: 8.50",
     },
-    {
-      institution: "Government P.U. College, Hosanagara",
-      degree:       "P.C.M.B",
-      period:       "2020 – 2021",
-      score:        "78.49%",
-    },
-    {
-      institution: "Government High School, Kanugodu, Hosanagara",
-      degree:       "S.S.L.C",
-      period:       "2018 – 2019",
-      score:        "82.02%",
-    },
   ],
 
   /* ── Skills ───────────────────────────────────────── */
@@ -104,7 +92,7 @@ const DATA = {
     {
       icon:     "⚙️",
       category: "Languages",
-      tags:     ["Java", "Kotlin", "Python"],
+      tags:     ["Java", "Kotlin", "Python", "Spring Boot"],
     },
     {
       icon:     "🔧",
@@ -149,7 +137,7 @@ const DATA = {
       title:   "Problem Freighter",
       desc:    "Backend system to manage damaged-item workflows in warehouse operations. Designed REST APIs using Kotlin and Micronaut, implemented PostgreSQL data models, and integrated cloud storage using AWS S3 — focusing on scalability and clean API contracts.",
       tech:    ["Kotlin", "Micronaut", "PostgreSQL", "AWS S3", "REST APIs"],
-      github:  null,  // set to null to hide the button
+      github:  null,
     },
   ],
 
